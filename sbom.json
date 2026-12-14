@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T10:03:25Z",
+  "generated": "2026-12-14T14:16:17Z",
   "image": "nextcloud",
   "tags": {
     "pkg": {
       "app_version": "35.0.1_1",
       "arch": "amd64",
-      "generated": "2026-12-03T10:02:02Z",
+      "generated": "2026-12-14T14:13:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -84,7 +84,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -203,7 +203,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -224,7 +224,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -346,7 +346,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -580,7 +580,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -818,7 +818,7 @@
               "MIT"
             ],
             "name": "libfontenc",
-            "version": "1.1.9"
+            "version": "1.1.10"
           },
           {
             "licenses": [
@@ -1219,14 +1219,14 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7,3"
+            "version": "1.30.9_1,3"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1296,7 +1296,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
@@ -1899,7 +1899,7 @@
     "pkg-latest": {
       "app_version": "35.0.3_1",
       "arch": "amd64",
-      "generated": "2026-12-01T09:20:00Z",
+      "generated": "2026-12-14T14:14:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1978,7 +1978,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2097,7 +2097,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2118,7 +2118,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2304,7 +2304,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -2374,6 +2374,17 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE",
+              "MIT",
+              "BSD3CLAUSE",
+              "APACHE20",
+              "GPLv3+"
+            ],
+            "name": "glslang",
+            "version": "16.7.0_1"
+          },
+          {
+            "licenses": [
               "LGPL3"
             ],
             "name": "gmp",
@@ -2415,7 +2426,7 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
@@ -2426,11 +2437,10 @@
           },
           {
             "licenses": [
-              "MIT",
-              "GPLv2+"
+              "GPL-2.0-or-later"
             ],
             "name": "hwdata",
-            "version": "0.413,1"
+            "version": "0.414,1"
           },
           {
             "licenses": [
@@ -2475,14 +2485,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "LGPL20+"
             ],
             "name": "lame",
-            "version": "4.0_1"
+            "version": "4.1"
           },
           {
             "licenses": [
@@ -2721,7 +2731,7 @@
               "LGPL21+"
             ],
             "name": "libgcrypt",
-            "version": "1.12.4_1"
+            "version": "1.12.5"
           },
           {
             "licenses": [
@@ -2744,14 +2754,14 @@
               "GPLv2"
             ],
             "name": "libgpg-error",
-            "version": "1.61_1"
+            "version": "1.62"
           },
           {
             "licenses": [
               "LGPL3+"
             ],
             "name": "libheif",
-            "version": "1.23.7_1"
+            "version": "1.23.7_2"
           },
           {
             "licenses": [
@@ -2925,7 +2935,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -2996,7 +3006,7 @@
               "MIT"
             ],
             "name": "libxkbcommon",
-            "version": "1.13.2_1"
+            "version": "1.13.3"
           },
           {
             "licenses": [
@@ -3057,7 +3067,7 @@
               "MIT"
             ],
             "name": "mesa-libs",
-            "version": "26.2.2_1"
+            "version": "26.2.2_2"
           },
           {
             "licenses": [
@@ -3092,7 +3102,7 @@
               "LGPL21"
             ],
             "name": "mpg123",
-            "version": "1.33.7_1"
+            "version": "1.34.0"
           },
           {
             "licenses": [
@@ -3114,14 +3124,14 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7_2,3"
+            "version": "1.30.8_6,3"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -3184,14 +3194,14 @@
               "LGPL21+"
             ],
             "name": "pango",
-            "version": "1.58.2_1"
+            "version": "1.59.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
@@ -3552,7 +3562,7 @@
               "APACHE20"
             ],
             "name": "shaderc",
-            "version": "2026.4_1"
+            "version": "2026.5"
           },
           {
             "licenses": [
@@ -3566,14 +3576,14 @@
               "NCSA"
             ],
             "name": "spirv-llvm-translator-llvm19",
-            "version": "19.1.24"
+            "version": "19.1.25"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "spirv-tools",
-            "version": "2026.4"
+            "version": "2026.5"
           },
           {
             "licenses": [
@@ -3596,7 +3606,7 @@
               "BSD3CLAUSE"
             ],
             "name": "svt-av1",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -3624,7 +3634,7 @@
               "APACHE20"
             ],
             "name": "vulkan-loader",
-            "version": "1.4.368"
+            "version": "1.4.369"
           },
           {
             "licenses": [
@@ -3674,7 +3684,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -3780,7 +3790,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 248,
+        "freebsd": 249,
         "go": 0,
         "java": 0,
         "node": 16,
@@ -3788,7 +3798,7 @@
         "python": 2,
         "ruby": 0,
         "rust": 0,
-        "total": 266
+        "total": 267
       }
     }
   }
