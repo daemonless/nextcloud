@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:16:17Z",
+  "generated": "2026-12-15T15:14:21Z",
   "image": "nextcloud",
   "tags": {
     "pkg": {
@@ -1897,9 +1897,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "35.0.3_1",
+      "app_version": "35.0.4",
       "arch": "amd64",
-      "generated": "2026-12-14T14:14:08Z",
+      "generated": "2026-12-15T15:12:19Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2240,7 +2240,7 @@
               "MIT"
             ],
             "name": "curl",
-            "version": "8.23.0_1"
+            "version": "8.24.0"
           },
           {
             "licenses": [
@@ -2356,7 +2356,7 @@
               "AGPLv3"
             ],
             "name": "ghostscript10",
-            "version": "10.08.0_1"
+            "version": "10.08.1"
           },
           {
             "licenses": [
@@ -2506,7 +2506,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -3117,7 +3117,7 @@
               "AGPLv3"
             ],
             "name": "nextcloud-php85",
-            "version": "35.0.3_1"
+            "version": "35.0.4"
           },
           {
             "licenses": [
@@ -3534,7 +3534,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -3590,7 +3590,7 @@
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -3701,6 +3701,11 @@
             "version": "5.3.0-dev.0"
           },
           {
+            "name": "files_lock",
+            "purl": "",
+            "version": "35.0.0-dev.0"
+          },
+          {
             "name": "files_pdfviewer",
             "purl": "",
             "version": "8.0.0-dev.0"
@@ -3781,7 +3786,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           }
         ],
         "ruby": [],
@@ -3793,12 +3798,12 @@
         "freebsd": 249,
         "go": 0,
         "java": 0,
-        "node": 16,
+        "node": 17,
         "php": 0,
         "python": 2,
         "ruby": 0,
         "rust": 0,
-        "total": 267
+        "total": 268
       }
     }
   }
