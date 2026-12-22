@@ -91,6 +91,8 @@ pm.start_servers = 2
 pm.min_spare_servers = 1
 pm.max_spare_servers = 4
 pm.max_requests = 500
+security.limit_extensions = .php
+rlimit_core = 0
 
 ; Nextcloud recommended settings
 env[HOSTNAME] = $HOSTNAME
@@ -120,8 +122,16 @@ max_execution_time = 3600
 max_input_time = 3600
 output_buffering = Off
 
+; Hardening
+expose_php = Off
+zend.exception_ignore_args = On
+session.use_strict_mode = 1
+pcre.jit = 0
+
 ; OPcache settings
 opcache.enable = 1
+opcache.enable_cli = 0
+opcache.jit = disable
 opcache.interned_strings_buffer = 16
 opcache.max_accelerated_files = 10000
 opcache.memory_consumption = 128
@@ -129,11 +139,11 @@ opcache.save_comments = 1
 opcache.revalidate_freq = 1
 
 ; APCu settings
+apc.enabled = 1
 apc.enable_cli = 1
-
-; Date/time
-date.timezone = UTC
+apc.shm_size = 64M
 EOFINI
+    printf '\n; Date/time\ndate.timezone = %s\n' "${TZ:-UTC}" >> "$PHP_INI"
 fi
 
 echo "Nextcloud initialization complete"
